@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "days": [
+  {
+   "date": "2026-11-28",
+   "petrol": 312.0,
+   "diesel": 346.0,
+   "source": "https://www.ogra.org.pk/download/18706?lang=en"
+  },
   {
    "date": "2026-11-25",
    "petrol": 318.0,
