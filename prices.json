@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "days": [
   {
    "date": "2026-11-28",
@@ -514,7 +514,7 @@
   }
  ],
  "errors": [
-  "2026-12-01: could not find totals in 18757",
+  "2026-12-02: could not find totals in 18802",
   "2026-12-01: could not find totals in 18756",
   "2026-11-27: could not find totals in 18662",
   "2026-11-27: could not find totals in 18661",
